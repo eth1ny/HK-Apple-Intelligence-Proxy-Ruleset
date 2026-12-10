@@ -1,0 +1,34 @@
+#!name=Apple Intelligence (HK)
+#!desc=港版 iPhone / iPad / Mac 使用 Apple Intelligence 与 Siri 代理分流插件（安装时可自选目标策略组）
+#!author=eth1ny
+#!homepage=https://github.com/eth1ny/HK-Apple-Intelligence-Proxy-Ruleset
+#!tag=Apple, AI
+#!select=AppleAI, PROXY
+
+[Rule]
+DOMAIN,guzzoni.apple.com,AppleAI
+DOMAIN,api-siri-prod.apple.com,AppleAI
+DOMAIN,seed.siri.apple.com,AppleAI
+DOMAIN,wps.apple.com,AppleAI
+DOMAIN,mask-api.fe.apple-dns.net,AppleAI
+DOMAIN,mask-api.fe2.apple-dns.net,AppleAI
+DOMAIN,mask-api.icloud.com,AppleAI
+DOMAIN,mask-t.apple-dns.net,AppleAI
+DOMAIN,mask.apple-dns.net,AppleAI
+DOMAIN,probe.icloud.com,AppleAI
+DOMAIN,metrics.icloud.com,AppleAI
+DOMAIN,apple-carry-relay.cloudflare.com,AppleAI
+DOMAIN-SUFFIX,smoot.apple.com,AppleAI
+DOMAIN-SUFFIX,apple-relay.akamaized.net,AppleAI
+DOMAIN-SUFFIX,apple-relay.apple.com,AppleAI
+DOMAIN-SUFFIX,apple-relay.cloudflare.com,AppleAI
+DOMAIN-SUFFIX,apple-relay.fastly-edge.com,AppleAI
+DOMAIN-SUFFIX,apple-relay.mask.apple-dns.net,AppleAI
+DOMAIN-SUFFIX,cp4.cloudflare.com,AppleAI
+DOMAIN-SUFFIX,gspe1-ssl.ls.apple.com,AppleAI
+DOMAIN-SUFFIX,gateway.icloud.com,AppleAI
+DOMAIN-SUFFIX,ls.apple.com,AppleAI
+DOMAIN-SUFFIX,mask-h2.icloud.com,AppleAI
+DOMAIN-SUFFIX,mask.icloud.com,AppleAI
+DOMAIN-SUFFIX,apps.mzstatic.com,AppleAI
+DOMAIN-KEYWORD,siri,AppleAI

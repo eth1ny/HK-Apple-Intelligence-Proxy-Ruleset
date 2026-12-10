@@ -1,0 +1,30 @@
+# Apple Intelligence (HK Device) Proxy Ruleset for Quantumult X
+# Source: https://gist.github.com/eth1ny/c7aff98bb593e527f71583429eeabec9
+# Repo: https://github.com/eth1ny/HK-Apple-Intelligence-Proxy-Ruleset
+
+HOST,guzzoni.apple.com,PROXY
+HOST,api-siri-prod.apple.com,PROXY
+HOST,seed.siri.apple.com,PROXY
+HOST,wps.apple.com,PROXY
+HOST,mask-api.fe.apple-dns.net,PROXY
+HOST,mask-api.fe2.apple-dns.net,PROXY
+HOST,mask-api.icloud.com,PROXY
+HOST,mask-t.apple-dns.net,PROXY
+HOST,mask.apple-dns.net,PROXY
+HOST,probe.icloud.com,PROXY
+HOST,metrics.icloud.com,PROXY
+HOST,apple-carry-relay.cloudflare.com,PROXY
+HOST-SUFFIX,smoot.apple.com,PROXY
+HOST-SUFFIX,apple-relay.akamaized.net,PROXY
+HOST-SUFFIX,apple-relay.apple.com,PROXY
+HOST-SUFFIX,apple-relay.cloudflare.com,PROXY
+HOST-SUFFIX,apple-relay.fastly-edge.com,PROXY
+HOST-SUFFIX,apple-relay.mask.apple-dns.net,PROXY
+HOST-SUFFIX,cp4.cloudflare.com,PROXY
+HOST-SUFFIX,gspe1-ssl.ls.apple.com,PROXY
+HOST-SUFFIX,gateway.icloud.com,PROXY
+HOST-SUFFIX,ls.apple.com,PROXY
+HOST-SUFFIX,mask-h2.icloud.com,PROXY
+HOST-SUFFIX,mask.icloud.com,PROXY
+HOST-SUFFIX,apps.mzstatic.com,PROXY
+HOST-KEYWORD,siri,PROXY

@@ -1,0 +1,6 @@
+#!name=Apple Intelligence (HK)
+#!desc=港版 iPhone / iPad / Mac 使用 Apple Intelligence 与 Siri 代理分流模块（请确保配置中存在名为 PROXY 的策略组，或改用 RULE-SET 自定义策略）
+#!category=Apple
+
+[Rule]
+RULE-SET,https://raw.githubusercontent.com/eth1ny/HK-Apple-Intelligence-Proxy-Ruleset/main/rules/surge/apple-intelligence-hk.list,PROXY
