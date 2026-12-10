@@ -2,8 +2,12 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
+**简体中文** | [English](README_EN.md)
+
 专为**港版 iPhone（及其他适用 Apple 设备）**设计的 **Apple Intelligence（苹果智能）与 Siri 代理分流规则集**。
 在不开启全局代理的前提下，仅将 Apple Intelligence、Private Cloud Compute（私有云计算）、Siri 及 Apple Relay / Mask 等关键域名精准分流至受支持的地区节点，兼顾国内日常应用直连速度与 Apple Intelligence 完整体验。
+
+> Proxy ruleset for enabling and using **Apple Intelligence** & **Siri** on Hong Kong iPhones and compatible Apple devices across Shadowrocket, Surge, Loon, Quantumult X, Clash / Mihomo / Stash, and sing-box.
 
 > 原始规则集来源：[eth1ny/c7aff98bb593e527f71583429eeabec9](https://gist.github.com/eth1ny/c7aff98bb593e527f71583429eeabec9)
 
