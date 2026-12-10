@@ -6,6 +6,7 @@
 
 专为**港版 iPhone（及其他适用 Apple 设备）**设计的 **Apple Intelligence（苹果智能）与 Siri 代理分流规则集**。
 在不开启全局代理的前提下，仅将 Apple Intelligence、Private Cloud Compute（私有云计算）、Siri 及 Apple Relay / Mask 等关键域名精准分流至受支持的地区节点，兼顾国内日常应用直连速度与 Apple Intelligence 完整体验。
+<img width="4824" height="2622" alt="Apple Intelligence Setting" src="https://github.com/user-attachments/assets/bee92aa9-fff0-4d9d-adc4-b7fe6903642f" />
 
 > Proxy ruleset for enabling and using **Apple Intelligence** & **Siri** on Hong Kong iPhones and compatible Apple devices across Shadowrocket, Surge, Loon, Quantumult X, Clash / Mihomo / Stash, and sing-box.
 
